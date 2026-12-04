@@ -3,7 +3,7 @@
     "php" : ">=8.4.27"
   },
   "require-dev"       : {
-    "rector/rector" : "^2.9.2"
+    "rector/rector" : "^2.9.3"
   },
   "scripts"           : {
     "fix"   : "vendor/bin/rector",
