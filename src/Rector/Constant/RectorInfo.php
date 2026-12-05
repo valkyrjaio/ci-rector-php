@@ -26,5 +26,5 @@ final class RectorInfo
      *
      * @var non-empty-string
      */
-    public const string VERSION_BUILD_DATE_TIME = 'December 4 2026 12:32:25 MST';
+    public const string VERSION_BUILD_DATE_TIME = 'December 5 2026 12:01:27 MST';
 }
