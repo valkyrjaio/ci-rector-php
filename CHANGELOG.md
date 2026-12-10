@@ -1,6 +1,11 @@
 # Release Notes for 26.x
 
-## [Unreleased](https://github.com/valkyrjaio/rector/compare/v26.3.83...26.x)
+## [Unreleased](https://github.com/valkyrjaio/rector/compare/v26.3.84...26.x)
+
+## [v26.3.84](https://github.com/valkyrjaio/rector/compare/v26.3.83...v26.3.84) - 2026-12-09
+
+* [Workflow] ci: Update .github workflow refs to v26.26.9 by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/ci-rector-php/pull/386
+* [Dependency] build: Update composer dependencies by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/ci-rector-php/pull/385
 
 ## [v26.3.83](https://github.com/valkyrjaio/rector/compare/v26.3.82...v26.3.83) - 2026-12-08
 
