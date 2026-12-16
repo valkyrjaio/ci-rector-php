@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "6ea9ca441bc681c8e91018cb1ecc85ec",
+    "content-hash": "2710fd99d8874abc3114de2f8adefcb8",
     "packages": [
         {
             "name": "nette/utils",
