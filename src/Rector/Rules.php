@@ -21,7 +21,6 @@ use Rector\DeadCode\Rector\ClassMethod\RemoveUselessParamTagRector;
 use Rector\DeadCode\Rector\ClassMethod\RemoveUselessReturnTagRector;
 use Rector\DeadCode\Rector\StaticCall\RemoveParentCallWithoutParentRector;
 use Rector\Php55\Rector\ClassConstFetch\StaticToSelfOnFinalClassRector;
-use Rector\Php84\Rector\MethodCall\NewMethodCallWithoutParenthesesRector;
 use Rector\Php84\Rector\Param\ExplicitNullableParamTypeRector;
 use Rector\TypeDeclaration\Rector\ClassLike\AddVoidReturnTypeWhereNoReturnRector;
 use Valkyrja\Rector\CodingStyle\Rector\Stmt\RemoveNonConflictingAliasInUseStatementRector;
@@ -50,7 +49,6 @@ class Rules
                 AddOverrideAttributeToOverriddenMethodsRector::class,
                 ConvertStaticToSelfRector::class,
                 ExplicitNullableParamTypeRector::class,
-                NewMethodCallWithoutParenthesesRector::class,
                 RemoveNonConflictingAliasInUseStatementRector::class,
                 RemoveParentCallWithoutParentRector::class,
                 RemoveUselessAliasInUseStatementRector::class,
