@@ -95,7 +95,6 @@ across multiple worker processes.
 | `AddVoidReturnTypeWhereNoReturnRector`   | Adds `: void` return type to methods that have no `return` statement                             |
 | `ConvertStaticToSelfRector`              | Converts `static::` to `self::` inside non-final classes where late static binding is not needed |
 | `ExplicitNullableParamTypeRector`        | Converts `?Type` param declarations to `Type\|null` union syntax                                 |
-| `NewMethodCallWithoutParenthesesRector`  | Removes unnecessary parentheses from `new` expressions used directly in method chains (PHP 8.4)  |
 | `RemoveParentCallWithoutParentRector`    | Removes `parent::method()` calls when no parent class exists                                     |
 | `RemoveUselessAliasInUseStatementRector` | Removes aliases in `use` statements where the alias matches the class's own short name           |
 | `RemoveUselessParamTagRector`            | Removes `@param` PHPDoc tags whose type is already expressed in the signature                    |
