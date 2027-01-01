@@ -19,12 +19,12 @@ final class RectorInfo
      *
      * @var non-empty-string
      */
-    public const string VERSION = '26.3.87';
+    public const string VERSION = '26.3.88';
 
     /**
      * The Rector package version build datetime.
      *
      * @var non-empty-string
      */
-    public const string VERSION_BUILD_DATE_TIME = 'December 12 2026 19:31:00 MST';
+    public const string VERSION_BUILD_DATE_TIME = 'January 1 2027 11:40:43 MST';
 }
